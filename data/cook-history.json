@@ -1,18 +1,18 @@
 {
   "recipes": [
     {
+      "recipeId": "r70569",
+      "name": "Creamy chicken and sun-dried tomato pasta",
+      "cookedAt": "2026-11-29T07:37:27.621Z",
+      "imgSrc": "https://assets.tmecosys.com/image/upload/t_web_shared_recipe_221x240/img/recipe/ras/Assets/8642B2FD-AF87-4AD2-8D40-F5C70A8B409C/Derivates/B6609BD6-8DFE-4236-87BB-7D6F4E6549FC.jpg",
+      "href": "/recipes/recipe/en-AU/r70569"
+    },
+    {
       "recipeId": "r67224",
       "name": "Meatballs with tomato sauce",
       "cookedAt": "2026-11-24T07:20:41.883Z",
       "imgSrc": "https://assets.tmecosys.com/image/upload/t_web_shared_recipe_221x240/img/recipe/ras/Assets/da8bb8d6f73d46d01ab80f2fcac14630/Derivates/b80699b2bf92d7e127fc59dbaabbb6dd5f5263b8.jpg",
       "href": "/recipes/recipe/en-AU/r67224"
-    },
-    {
-      "recipeId": "r70569",
-      "name": "Creamy chicken and sun-dried tomato pasta",
-      "cookedAt": "2026-11-09T06:17:58.911Z",
-      "imgSrc": "https://assets.tmecosys.com/image/upload/t_web_shared_recipe_221x240/img/recipe/ras/Assets/8642B2FD-AF87-4AD2-8D40-F5C70A8B409C/Derivates/B6609BD6-8DFE-4236-87BB-7D6F4E6549FC.jpg",
-      "href": "/recipes/recipe/en-AU/r70569"
     },
     {
       "recipeId": "r793326",
@@ -148,5 +148,5 @@
       "href": "/recipes/recipe/en-AU/r918188"
     }
   ],
-  "lastSynced": "2026-11-29T04:27:47.731Z"
+  "lastSynced": "2026-11-29T14:42:38.303Z"
 }
